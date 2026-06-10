@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <item name="etSisiKubus" type="id" />
+    <item name="cbPilihan1" type="id" />
+    <item name="cbPilihan2" type="id" />
+    <item name="cbPilihan3" type="id" />
+    <item name="btnProsesCheckBox" type="id" />
+    <item name="tvHasilCheckBox" type="id" />
+</resources>
